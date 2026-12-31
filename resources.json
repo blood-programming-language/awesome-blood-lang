@@ -1,7 +1,142 @@
 [
-  {"name":"Upstream Blood","url":"https://github.com/anomalyco/blood","kind":"compiler"},
-  {"name":"Blood 0.0.28","url":"https://github.com/anomalyco/blood/releases/tag/v0.0.28","kind":"release"},
-  {"name":"Upstream MCP","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/mcp","kind":"library"},
-  {"name":"Upstream PostgreSQL","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/pg","kind":"library"},
-  {"name":"Upstream Redis","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/redis","kind":"library"}
+  {
+    "name": "Upstream Blood",
+    "url": "https://github.com/anomalyco/blood",
+    "kind": "compiler"
+  },
+  {
+    "name": "Blood 0.0.28",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.28",
+    "kind": "release"
+  },
+  {
+    "name": "Upstream MCP",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/mcp",
+    "kind": "library"
+  },
+  {
+    "name": "Upstream PostgreSQL",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/pg",
+    "kind": "library"
+  },
+  {
+    "name": "Upstream Redis",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/redis",
+    "kind": "library"
+  },
+  {
+    "name": "Blood Anything",
+    "url": "https://github.com/agnogad/blood-anything",
+    "kind": "migration"
+  },
+  {
+    "name": "Build on Blood",
+    "url": "https://github.com/build-on-blood",
+    "kind": "community"
+  },
+  {
+    "name": "Build on Blood playground",
+    "url": "https://github.com/build-on-blood/blood-playground",
+    "kind": "playground"
+  },
+  {
+    "name": "blood-mcp",
+    "url": "https://github.com/blood-programming-language/blood-mcp",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-sandbox",
+    "url": "https://github.com/blood-programming-language/blood-sandbox",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-harness",
+    "url": "https://github.com/blood-programming-language/blood-harness",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-python",
+    "url": "https://github.com/blood-programming-language/blood-python",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-replay",
+    "url": "https://github.com/blood-programming-language/blood-replay",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-schema",
+    "url": "https://github.com/blood-programming-language/blood-schema",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-verify-ci",
+    "url": "https://github.com/blood-programming-language/blood-verify-ci",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-pg",
+    "url": "https://github.com/blood-programming-language/blood-pg",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-redis",
+    "url": "https://github.com/blood-programming-language/blood-redis",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-wasm-edge",
+    "url": "https://github.com/blood-programming-language/blood-wasm-edge",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-benchmarks",
+    "url": "https://github.com/blood-programming-language/blood-benchmarks",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-vscode",
+    "url": "https://github.com/blood-programming-language/blood-vscode",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-migrate",
+    "url": "https://github.com/blood-programming-language/blood-migrate",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-playground",
+    "url": "https://github.com/blood-programming-language/blood-playground",
+    "kind": "community-project"
+  },
+  {
+    "name": "setup-blood",
+    "url": "https://github.com/blood-programming-language/setup-blood",
+    "kind": "community-project"
+  },
+  {
+    "name": "blood-programming-language.github.io",
+    "url": "https://github.com/blood-programming-language/blood-programming-language.github.io",
+    "kind": "community-project"
+  },
+  {
+    "name": "Blood Watch",
+    "url": "https://github.com/anomalyco/blood-watch",
+    "kind": "ecosystem tracker"
+  },
+  {
+    "name": "Blood Watch documentation",
+    "url": "https://github.com/anomalyco/blood-watch/blob/main/README.md",
+    "kind": "tracker documentation"
+  },
+  {
+    "name": "Upstream agent instructions",
+    "url": "https://github.com/anomalyco/blood/blob/dev/AGENTS.md",
+    "kind": "development guide"
+  },
+  {
+    "name": "Blood for VS Code (LegacyCodeHQ)",
+    "url": "https://open-vsx.org/extension/legacycodehq/blood",
+    "kind": "third-party editor extension"
+  }
 ]
