@@ -34,7 +34,7 @@ MIT license; upstream vendored components keep their original notices.
 ## Related projects
 
 - [Blood Programming Language community](https://github.com/blood-programming-language)
-- [Documentation](https://blood-programming-language.github.io/libraries/awesome-blood-lang/)
+- [Documentation](https://blood-programming-language.github.io/libraries-awesome-blood-lang.html)
 - [blood-mcp](https://github.com/blood-programming-language/blood-mcp)
 - [blood-sandbox](https://github.com/blood-programming-language/blood-sandbox)
 
