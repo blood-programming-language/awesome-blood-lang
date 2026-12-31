@@ -71,3 +71,12 @@ Repository links checked in the audit on 31 December 2026. Community projects ar
 - [blood-playground](https://github.com/blood-programming-language/blood-playground) — community-project.
 - [setup-blood](https://github.com/blood-programming-language/setup-blood) — community-project.
 - [blood-programming-language.github.io](https://github.com/blood-programming-language/blood-programming-language.github.io) — community-project.
+
+### More upstream and third-party resources
+
+- [Blood Watch](https://github.com/anomalyco/blood-watch) — ecosystem tracker.
+- [Blood Watch documentation](https://github.com/anomalyco/blood-watch/blob/main/README.md) — tracker documentation.
+- [Upstream agent instructions](https://github.com/anomalyco/blood/blob/dev/AGENTS.md) — development guide.
+- [Blood for VS Code (LegacyCodeHQ)](https://open-vsx.org/extension/legacycodehq/blood) — third-party editor extension.
+
+A Linguist language-detection PR was not confirmed, so it is not listed.

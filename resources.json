@@ -118,5 +118,25 @@
     "name": "blood-programming-language.github.io",
     "url": "https://github.com/blood-programming-language/blood-programming-language.github.io",
     "kind": "community-project"
+  },
+  {
+    "name": "Blood Watch",
+    "url": "https://github.com/anomalyco/blood-watch",
+    "kind": "ecosystem tracker"
+  },
+  {
+    "name": "Blood Watch documentation",
+    "url": "https://github.com/anomalyco/blood-watch/blob/main/README.md",
+    "kind": "tracker documentation"
+  },
+  {
+    "name": "Upstream agent instructions",
+    "url": "https://github.com/anomalyco/blood/blob/dev/AGENTS.md",
+    "kind": "development guide"
+  },
+  {
+    "name": "Blood for VS Code (LegacyCodeHQ)",
+    "url": "https://open-vsx.org/extension/legacycodehq/blood",
+    "kind": "third-party editor extension"
   }
 ]
