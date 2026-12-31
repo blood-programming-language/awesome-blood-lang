@@ -1,0 +1,12 @@
+# awesome-blood-lang
+
+> Curated Blood programming language libraries and developer resources. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](validate.py)
+- [Agent skill](skills/awesome-blood-lang/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+Curated resource list, not a registry; local schema checks do not verify live external links.
