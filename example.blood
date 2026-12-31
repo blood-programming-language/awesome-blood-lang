@@ -1,0 +1,14 @@
+namespace blood_learning_example
+
+/// Compiler-ready getting-started example for the resource directory.
+pub fn greet(name: str) -> str {
+    "Hello, $name!"
+}
+
+pub fn main() -> u8 {
+    if greet("Ada") == "Hello, Ada!" { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert greet("Ada") == "Hello, Ada!"
+}
