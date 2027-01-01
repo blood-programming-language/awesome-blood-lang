@@ -1,7 +1,47 @@
 [
-  {"name":"Upstream Blood","url":"https://github.com/anomalyco/blood","kind":"compiler"},
-  {"name":"Blood 0.0.28","url":"https://github.com/anomalyco/blood/releases/tag/v0.0.28","kind":"release"},
-  {"name":"Upstream MCP","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/mcp","kind":"library"},
-  {"name":"Upstream PostgreSQL","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/pg","kind":"library"},
-  {"name":"Upstream Redis","url":"https://github.com/anomalyco/blood/tree/v0.0.28/pkg/redis","kind":"library"}
+  {
+    "name": "Upstream Blood",
+    "url": "https://github.com/anomalyco/blood",
+    "kind": "compiler"
+  },
+  {
+    "name": "Blood 0.0.28",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.28",
+    "kind": "release"
+  },
+  {
+    "name": "Upstream MCP",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/mcp",
+    "kind": "library"
+  },
+  {
+    "name": "Upstream PostgreSQL",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/pg",
+    "kind": "library"
+  },
+  {
+    "name": "Upstream Redis",
+    "url": "https://github.com/anomalyco/blood/tree/v0.0.28/pkg/redis",
+    "kind": "library"
+  },
+  {
+    "name": "Hero Blood OS",
+    "url": "https://github.com/osblood/blood_release",
+    "kind": "distribution"
+  },
+  {
+    "name": "Blood Navigator",
+    "url": "https://github.com/osblood/blood_navigator",
+    "kind": "application"
+  },
+  {
+    "name": "Blood Office",
+    "url": "https://github.com/osblood/blood_office",
+    "kind": "application"
+  },
+  {
+    "name": "Blood Voice",
+    "url": "https://github.com/osblood/blood_voice",
+    "kind": "application"
+  }
 ]
